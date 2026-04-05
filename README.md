@@ -1,3 +1,5 @@
+⚡ Engineered by Kiliandiama | The Diama Protocol [10/10] | All rights reserved.
+
 🧠 Vanguard OS v4 — Psychic Immunity System
 
 Vanguard OS v4 is an experimental cognitive simulation framework that models stress processing, resilience growth, and emotional state regulation using asynchronous Python architecture.
